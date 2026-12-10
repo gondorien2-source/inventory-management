@@ -6,8 +6,45 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
+    reports: 'レポート',
+    mainNavigation: 'メインナビゲーション',
+    openMenu: 'メニューを開く',
+    closeMenu: 'メニューを閉じる',
+    collapseSidebar: 'サイドバーを折りたたむ',
+    expandSidebar: 'サイドバーを展開',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
+  },
+
+  // 補充発注
+  restocking: {
+    title: '補充発注',
+    description: '予算を選択して推奨補充数量を確認し、発注します',
+    budgetLabel: '補充予算',
+    maxBudgetNote: '有効な最大予算: {amount}',
+    budget: '予算',
+    recommendedTotal: '推奨合計',
+    remainingBudget: '残り予算',
+    leadTime: '発注リードタイム',
+    days: '{count}日',
+    recommendedItems: '推奨品目',
+    table: {
+      sku: 'SKU',
+      name: '品名',
+      trend: '傾向',
+      quantity: '数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム(日)'
+    },
+    empty: 'この予算で購入できる品目はありません。予算を増やすと推奨が表示されます。',
+    placeOrder: '発注する',
+    placingOrder: '発注中...',
+    orderPlaced: '注文 {orderNumber} を送信しました。納品予定日: {date}。',
+    viewOrders: '注文を表示',
+    loadError: '補充推奨の読み込みに失敗しました',
+    submitError: '補充発注に失敗しました'
   },
 
   // Dashboard
@@ -103,6 +140,18 @@ export default {
 
   // Orders
   orders: {
+    submitted: {
+      title: '発注済みの注文',
+      empty: '補充発注はまだ送信されていません',
+      loadError: '補充発注の読み込みに失敗しました',
+      orderNumber: '注文番号',
+      submittedDate: '発注日',
+      items: '品目数',
+      totalCost: '合計コスト',
+      status: 'ステータス',
+      leadTime: 'リードタイム(日)',
+      expectedDelivery: '納品予定日'
+    },
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
@@ -189,12 +238,44 @@ export default {
   },
 
   // Filters
+  purchaseOrder: {
+    createButton: '発注書作成',
+    viewButton: '発注書表示',
+    createTitle: '発注書の作成',
+    viewTitle: '発注書の詳細',
+    item: '品目',
+    shortage: '不足',
+    units: '単位',
+    supplierName: '仕入先名',
+    quantity: '数量',
+    unitCost: '単価',
+    expectedDelivery: '納品予定日',
+    notes: '備考（任意）',
+    poId: '発注書ID',
+    totalCost: '合計金額',
+    status: 'ステータス',
+    createdDate: '作成日',
+    submit: '発注書を作成',
+    submitting: '作成中...',
+    cancel: 'キャンセル',
+    close: '閉じる',
+    loading: '発注書を読み込み中...',
+    loadError: '発注書の読み込みに失敗しました',
+    createError: '発注書の作成に失敗しました',
+    errorSupplier: '仕入先名は必須です',
+    errorQuantity: '数量は1以上の整数にしてください',
+    errorUnitCost: '単価は0より大きい値にしてください',
+    errorDate: '納品予定日は必須です',
+    none: 'なし'
+  },
   filters: {
     timePeriod: '期間',
     location: '場所',
     category: 'カテゴリ',
     orderStatus: '注文ステータス',
     all: 'すべて',
+    toolbar: 'グローバルフィルター',
+    reset: 'すべてのフィルターをリセット',
     allMonths: 'すべての月'
   },
 

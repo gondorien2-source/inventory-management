@@ -6,8 +6,45 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
+    reports: 'Reports',
+    mainNavigation: 'Main navigation',
+    openMenu: 'Open menu',
+    closeMenu: 'Close menu',
+    collapseSidebar: 'Collapse sidebar',
+    expandSidebar: 'Expand sidebar',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Choose a budget to get recommended restocking quantities, then place an order',
+    budgetLabel: 'Restocking Budget',
+    maxBudgetNote: 'Maximum useful budget: {amount}',
+    budget: 'Budget',
+    recommendedTotal: 'Recommended Total',
+    remainingBudget: 'Remaining Budget',
+    leadTime: 'Order Lead Time',
+    days: '{count} days',
+    recommendedItems: 'Recommended Items',
+    table: {
+      sku: 'SKU',
+      name: 'Item Name',
+      trend: 'Trend',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time (days)'
+    },
+    empty: 'No items fit within this budget. Increase the budget to see recommendations.',
+    placeOrder: 'Place Order',
+    placingOrder: 'Placing order...',
+    orderPlaced: 'Order {orderNumber} submitted. Expected delivery: {date}.',
+    viewOrders: 'View in Orders',
+    loadError: 'Failed to load restocking recommendations',
+    submitError: 'Failed to place restocking order'
   },
 
   // Dashboard
@@ -103,6 +140,18 @@ export default {
 
   // Orders
   orders: {
+    submitted: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders submitted yet',
+      loadError: 'Failed to load restocking orders',
+      orderNumber: 'Order Number',
+      submittedDate: 'Submitted',
+      items: 'Items',
+      totalCost: 'Total Cost',
+      status: 'Status',
+      leadTime: 'Lead Time (days)',
+      expectedDelivery: 'Expected Delivery'
+    },
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
@@ -189,12 +238,44 @@ export default {
   },
 
   // Filters
+  purchaseOrder: {
+    createButton: 'Create PO',
+    viewButton: 'View PO',
+    createTitle: 'Create Purchase Order',
+    viewTitle: 'Purchase Order Details',
+    item: 'Item',
+    shortage: 'Shortage',
+    units: 'units',
+    supplierName: 'Supplier Name',
+    quantity: 'Quantity',
+    unitCost: 'Unit Cost',
+    expectedDelivery: 'Expected Delivery Date',
+    notes: 'Notes (optional)',
+    poId: 'PO ID',
+    totalCost: 'Total Cost',
+    status: 'Status',
+    createdDate: 'Created',
+    submit: 'Create Purchase Order',
+    submitting: 'Creating...',
+    cancel: 'Cancel',
+    close: 'Close',
+    loading: 'Loading purchase order...',
+    loadError: 'Failed to load purchase order',
+    createError: 'Failed to create purchase order',
+    errorSupplier: 'Supplier name is required',
+    errorQuantity: 'Quantity must be a whole number greater than 0',
+    errorUnitCost: 'Unit cost must be greater than 0',
+    errorDate: 'Expected delivery date is required',
+    none: 'None'
+  },
   filters: {
     timePeriod: 'Time Period',
     location: 'Location',
     category: 'Category',
     orderStatus: 'Order Status',
     all: 'All',
+    toolbar: 'Global filters',
+    reset: 'Reset all filters',
     allMonths: 'All Months'
   },
 
